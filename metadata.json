@@ -1,0 +1,6 @@
+{
+  "name": "PBTE DIT MS Office 2016 Study Book",
+  "description": "Complete bilingual (English + easy Urdu) interactive study book for PBTE 2-Year DIT 1st Semester MS Office 2016 covering all 5 chapters, 26 official topics, 60 practicals with viva Q&As, labelled vector diagrams, 75-mark mock exam, flashcards, shortcuts, print-to-PDF, and offline HTML download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
